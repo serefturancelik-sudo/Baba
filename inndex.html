@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babalar Günün Kutlu Olsun!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0a0a0a;
+            color: #00ff66;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+            border: 2px solid #00ff66;
+            border-radius: 15px;
+            background: rgba(0, 255, 102, 0.03);
+            box-shadow: 0 0 20px rgba(0, 255, 102, 0.2);
+            animation: fadeIn 1.5s ease-out;
+            max-width: 90%;
+            width: 450px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 255, 102, 0.6);
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #ffffff;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .heart {
+            font-size: 3rem;
+            color: #00ff66;
+            margin-top: 15px;
+            animation: pulse 1.2s infinite;
+            text-shadow: 0 0 15px rgba(0, 255, 102, 0.8);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sistem Mesajı:</h1>
+        <p><strong>Babalar Günün Kutlu Olsun Baba!</strong></p>
+        <p>Dünyanın en iyi ve en teknolojik babasına... İyi ki varsın!</p>
+        <div class="heart">💚</div>
+    </div>
+
+</body>
+</html>
